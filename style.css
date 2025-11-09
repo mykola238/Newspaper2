@@ -1,0 +1,47 @@
+h1{
+    font-size: 30px;
+    color: yellow;
+}
+
+body{
+    background-color: dodgerblue;
+    margin: 0;
+}
+
+p{
+    color: orange;
+    font-size: 26px;
+}
+
+header{
+    background-color: crimson;
+}
+
+h3{
+    font-size: 30px;
+    color: green;
+}
+
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.photo-list{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+li{
+    max-width: 400px;
+}
+
+footer{
+    background-color: crimson;
+}
+
+h1,h2,h3,p{
+    margin:0;
+}
